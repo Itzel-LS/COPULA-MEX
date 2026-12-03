@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Copula-based multivariate drought index (MSDI) and its probabilistic forecast: code and data"
+type: software
+license: MIT
+repository-code: "https://github.com/Itzel-LS/msdi-copula-forecast"
+authors:
+  - family-names: "Luviano-Soto"
+    given-names: "Itzel"
+    affiliation: "Universidad Michoacana de San Nicolás de Hidalgo"
+  - family-names: "Flores-Fernandez"
+    given-names: "Giovanni"
+  - family-names: "Olmos-Navarrete"
+    given-names: "Bertha"
+  - family-names: "Raya"
+    given-names: "Alfredo"
+version: "1.0.0"
+date-released: "2026-12-02"
+# doi: 10.5281/zenodo.XXXXXXX   (uncomment after the Zenodo release)
